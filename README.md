@@ -62,8 +62,6 @@ streamlit run app/app.py
 5. **Evaluation** — AUC-ROC, F1, Precision, Recall, Confusion Matrix
 6. **Explainability** — SHAP feature importance
 
-## Resume Line
-> "Built an electricity theft detection system on SGCC smart meter data (42K consumers) using XGBoost with SMOTE; achieved 0.91+ AUC-ROC; added SHAP explainability and Streamlit dashboard for anomaly visualization."
 
 ## Key Skills Demonstrated
 - Time-series feature engineering
